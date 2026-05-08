@@ -1,0 +1,8 @@
+# Abundance file — 'model_id  value' per line
+# Values are relative abundances (e.g. from taxa-mapping output).
+# Missing models default to 1.0.
+Akkermansia_muciniphila_ATCC_BAA_835        0.12
+Bacteroides_thetaiotaomicron_VPI_5482       0.28
+Bifidobacterium_longum_NCC2705              0.08
+Faecalibacterium_prausnitzii_A2_165         0.35
+Lactobacillus_acidophilus_NCFM              0.17

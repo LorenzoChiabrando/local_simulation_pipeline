@@ -1,0 +1,50 @@
+# ---------- Python ----------
+source/venv/
+**/venv/
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.pytest_cache/
+
+# ---------- C++ build artifacts ----------
+source/solver/pipeline/build/
+source/solver/highs_local/
+**/build/
+*.o
+*.so
+*.a
+*.dylib
+*.exe
+solver_cpp
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# ---------- Paper / docs / notes ----------
+source/solver/paper_formula/
+*.pdf
+
+# Note / analisi locali generate da Claude
+source/solver/README.md
+source/solver/PERFORMANCE_NOTES.md
+
+# ---------- Output dei run ----------
+output/run_*/
+!output/.gitkeep
+
+# ---------- Claude ----------
+.claude/
+**/.claude/
+
+# ---------- Editor / OS ----------
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db

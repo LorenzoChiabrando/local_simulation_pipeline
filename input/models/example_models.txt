@@ -1,0 +1,8 @@
+# AGORA2 model IDs — one per line
+# These are the IDs produced by taxa-mapping (the 'mat' column in final_mapping.csv).
+# Use ./run.sh --mapping-csv to read accepted models directly from a mapping run.
+Akkermansia_muciniphila_ATCC_BAA_835
+Bacteroides_thetaiotaomicron_VPI_5482
+Bifidobacterium_longum_NCC2705
+Faecalibacterium_prausnitzii_A2_165
+Lactobacillus_acidophilus_NCFM

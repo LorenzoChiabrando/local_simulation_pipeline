@@ -1,0 +1,4 @@
+# Short-chain fatty acids (SCFA) — main microbial metabolites of interest
+EX_but(u)    # butyrate
+EX_ppa(u)    # propionate
+EX_ac(u)     # acetate

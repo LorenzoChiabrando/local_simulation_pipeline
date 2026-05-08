@@ -1,0 +1,9 @@
+# Target reactions to optimise (one per line).
+# These are typically SCFA exchange reactions in the lumen compartment.
+# Both (u) and (e) compartment suffixes are accepted; (e) is translated to (u) automatically.
+
+EX_but(u)    # butyrate
+EX_ppa(u)    # propionate
+EX_ac(u)     # acetate
+EX_lac_L(u)  # L-lactate
+EX_etoh(u)   # ethanol

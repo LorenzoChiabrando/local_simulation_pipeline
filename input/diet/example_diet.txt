@@ -1,0 +1,41 @@
+# AGORA2 diet file
+# Format: EX_metabolite(u)  flux_value
+# Reactions must use the (u) suffix (lumen compartment in AGORA2 models).
+# Flux values are lower bounds (negative = uptake allowed up to that rate).
+#
+# This is a minimal subset of the Average European Diet.
+# For a full diet, use the AGORA2 diet files from:
+#   https://github.com/vmh.life or the MINeBUGS platform diet selector.
+
+EX_glc_D(u)	-10
+EX_fru(u)	-5
+EX_gal(u)	-5
+EX_mnl(u)	-5
+EX_ala_L(u)	-10
+EX_arg_L(u)	-5
+EX_asn_L(u)	-5
+EX_asp_L(u)	-5
+EX_cys_L(u)	-1
+EX_gln_L(u)	-5
+EX_glu_L(u)	-5
+EX_gly(u)	-10
+EX_his_L(u)	-2
+EX_ile_L(u)	-5
+EX_leu_L(u)	-5
+EX_lys_L(u)	-5
+EX_met_L(u)	-2
+EX_phe_L(u)	-3
+EX_pro_L(u)	-5
+EX_ser_L(u)	-5
+EX_thr_L(u)	-5
+EX_trp_L(u)	-2
+EX_tyr_L(u)	-3
+EX_val_L(u)	-5
+EX_h2o(u)	-100
+EX_h(u)	-100
+EX_o2(u)	-10
+EX_co2(u)	-10
+EX_nh4(u)	-10
+EX_pi(u)	-10
+EX_so4(u)	-5
+EX_fe2(u)	-1
